@@ -1,0 +1,18 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="springBodega" type="Application" factoryName="Application" editBeforeRun="true" activateToolWindowBeforeRun="false">
+    <option name="ALTERNATIVE_JRE_PATH" value="17" />
+    <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+    <envs>
+      <env name="DB_PASSWORD" value="password" />
+      <env name="DB_URL" value="spring.datasource.url=jdbc:postgresql://db_bodega:5432/bodega_bd ✅" />
+      <env name="DB_USER_NAME" value="postgres" />
+    </envs>
+    <option name="MAIN_CLASS_NAME" value="com.c.c.sistema_bodega.SistemaBodegaApplication" />
+    <module name="sistema-bodega" />
+    <option name="PROGRAM_PARAMETERS" value=" " />
+    <option name="VM_PARAMETERS" value="C:\Users\carlo\Desktop\Sistem-bodega\sistema-bodega\newrelic-java\newrelic\newrelic.jar" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

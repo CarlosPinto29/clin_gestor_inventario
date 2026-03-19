@@ -1,0 +1,937 @@
+2026-03-15T18:27:43,257-0300 [13492 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T18:27:43,257-0300 [13492 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T18:27:43,257-0300 [13492 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T18:27:43,257-0300 [13492 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T18:27:43,257-0300 [13492 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T18:27:43,257-0300 [13492 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T18:27:43,820-0300 [13492 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T18:27:44,632-0300 [13492 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T18:27:44,635-0300 [13492 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T18:27:44,635-0300 [13492 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T18:27:44,635-0300 [13492 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T18:27:44,639-0300 [13492 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T18:27:44,959-0300 [13492 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T18:27:45,147-0300 [13492 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T18:27:45,156-0300 [13492 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T18:27:45,156-0300 [13492 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T18:27:45,156-0300 [13492 1] com.newrelic INFO: Premain startup complete in 2.811ms
+2026-03-15T18:27:45,158-0300 [13492 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T18:27:48,776-0300 [13492 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T18:27:55,180-0300 [13492 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T18:27:55,182-0300 [13492 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T18:27:56,473-0300 [13492 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T18:27:57,750-0300 [13492 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T18:27:57,750-0300 [13492 57] com.newrelic INFO: Agent run id: BZFdJUaBlks7AHdzAUDZmFRptyScAAIBAAAnIQEAADS0AgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T18:27:57,751-0300 [13492 57] com.newrelic INFO: Agent 13492@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T18:27:57,751-0300 [13492 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T18:27:57,752-0300 [13492 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T18:27:57,752-0300 [13492 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T18:27:57,752-0300 [13492 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T18:27:57,754-0300 [13492 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T18:27:57,754-0300 [13492 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T18:27:57,754-0300 [13492 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T18:27:58,462-0300 [13492 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T18:27:58,462-0300 [13492 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T18:27:58,462-0300 [13492 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T18:38:20,878-0300 [13492 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T18:44:31,247-0300 [18588 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T18:44:31,248-0300 [18588 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T18:44:31,248-0300 [18588 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T18:44:31,248-0300 [18588 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T18:44:31,248-0300 [18588 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T18:44:31,248-0300 [18588 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T18:44:31,714-0300 [18588 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T18:44:32,331-0300 [18588 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T18:44:32,333-0300 [18588 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T18:44:32,334-0300 [18588 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T18:44:32,334-0300 [18588 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T18:44:32,337-0300 [18588 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T18:44:32,548-0300 [18588 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T18:44:32,720-0300 [18588 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T18:44:32,724-0300 [18588 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T18:44:32,724-0300 [18588 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T18:44:32,725-0300 [18588 1] com.newrelic INFO: Premain startup complete in 2.201ms
+2026-03-15T18:44:32,726-0300 [18588 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T18:44:35,356-0300 [18588 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T18:44:42,740-0300 [18588 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T18:44:42,741-0300 [18588 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T18:44:43,930-0300 [18588 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T18:44:44,685-0300 [18588 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T18:44:44,685-0300 [18588 57] com.newrelic INFO: Agent run id: BeKKKTuJlLRWAHdzAUDZmFRptyiYAAIBAAAnIQEAAEicAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T18:44:44,685-0300 [18588 57] com.newrelic INFO: Agent 18588@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T18:44:44,686-0300 [18588 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T18:44:44,687-0300 [18588 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T18:44:44,687-0300 [18588 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T18:44:44,687-0300 [18588 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T18:44:44,690-0300 [18588 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T18:44:44,690-0300 [18588 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T18:44:44,690-0300 [18588 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T18:44:45,048-0300 [18588 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T18:44:45,048-0300 [18588 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T18:44:45,049-0300 [18588 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T18:50:15,086-0300 [18588 83] com.newrelic ERROR: A socket exception was encountered while sending data to New Relic (java.net.SocketException: Connection reset). Please check your network / proxy settings.
+2026-03-15T19:12:39,024-0300 [18588 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T19:12:42,701-0300 [17760 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T19:12:42,702-0300 [17760 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T19:12:42,702-0300 [17760 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T19:12:42,702-0300 [17760 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T19:12:42,702-0300 [17760 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T19:12:42,702-0300 [17760 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T19:12:43,172-0300 [17760 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T19:12:43,816-0300 [17760 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T19:12:43,819-0300 [17760 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T19:12:43,819-0300 [17760 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T19:12:43,819-0300 [17760 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T19:12:43,824-0300 [17760 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T19:12:44,078-0300 [17760 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T19:12:44,232-0300 [17760 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T19:12:44,237-0300 [17760 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T19:12:44,237-0300 [17760 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T19:12:44,237-0300 [17760 1] com.newrelic INFO: Premain startup complete in 2.321ms
+2026-03-15T19:12:44,238-0300 [17760 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T19:12:46,740-0300 [17760 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T19:12:54,253-0300 [17760 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T19:12:54,254-0300 [17760 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T19:12:55,546-0300 [17760 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T19:12:57,153-0300 [17760 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T19:12:57,153-0300 [17760 57] com.newrelic INFO: Agent run id: BRl30fSnNbxtAHdzAUDZmFRpty8oAAIBAAAnIQEAAEVgAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T19:12:57,153-0300 [17760 57] com.newrelic INFO: Agent 17760@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T19:12:57,154-0300 [17760 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T19:12:57,155-0300 [17760 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T19:12:57,155-0300 [17760 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T19:12:57,155-0300 [17760 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T19:12:57,157-0300 [17760 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T19:12:57,157-0300 [17760 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T19:12:57,157-0300 [17760 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T19:12:57,951-0300 [17760 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T19:12:57,951-0300 [17760 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T19:12:57,952-0300 [17760 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T19:17:47,422-0300 [17760 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T19:17:51,374-0300 [21296 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T19:17:51,374-0300 [21296 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T19:17:51,374-0300 [21296 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T19:17:51,374-0300 [21296 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T19:17:51,374-0300 [21296 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T19:17:51,374-0300 [21296 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T19:17:51,828-0300 [21296 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T19:17:52,413-0300 [21296 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T19:17:52,416-0300 [21296 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T19:17:52,416-0300 [21296 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T19:17:52,416-0300 [21296 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T19:17:52,424-0300 [21296 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T19:17:52,642-0300 [21296 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T19:17:52,782-0300 [21296 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T19:17:52,786-0300 [21296 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T19:17:52,787-0300 [21296 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T19:17:52,787-0300 [21296 1] com.newrelic INFO: Premain startup complete in 2.115ms
+2026-03-15T19:17:52,788-0300 [21296 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T19:17:55,856-0300 [21296 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T19:18:02,795-0300 [21296 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T19:18:02,796-0300 [21296 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T19:18:03,780-0300 [21296 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T19:18:04,829-0300 [21296 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T19:18:04,829-0300 [21296 57] com.newrelic INFO: Agent run id: Beurq9Pi5AR8AHdzAUDZmFRptzCQAAIBAAAnIQEAAFMwAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T19:18:04,829-0300 [21296 57] com.newrelic INFO: Agent 21296@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T19:18:04,829-0300 [21296 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T19:18:04,831-0300 [21296 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T19:18:04,831-0300 [21296 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T19:18:04,831-0300 [21296 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T19:18:04,833-0300 [21296 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T19:18:04,833-0300 [21296 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T19:18:04,833-0300 [21296 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T19:18:05,143-0300 [21296 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T19:18:05,144-0300 [21296 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T19:18:05,144-0300 [21296 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T19:31:08,949-0300 [21296 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T19:31:12,521-0300 [8324 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T19:31:12,521-0300 [8324 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T19:31:12,521-0300 [8324 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T19:31:12,521-0300 [8324 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T19:31:12,521-0300 [8324 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T19:31:12,521-0300 [8324 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T19:31:12,972-0300 [8324 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T19:31:13,575-0300 [8324 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T19:31:13,578-0300 [8324 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T19:31:13,579-0300 [8324 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T19:31:13,579-0300 [8324 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T19:31:13,583-0300 [8324 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T19:31:13,807-0300 [8324 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T19:31:13,968-0300 [8324 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T19:31:13,972-0300 [8324 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T19:31:13,972-0300 [8324 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T19:31:13,972-0300 [8324 1] com.newrelic INFO: Premain startup complete in 2.185ms
+2026-03-15T19:31:13,974-0300 [8324 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T19:31:17,029-0300 [8324 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T19:31:23,997-0300 [8324 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T19:31:23,998-0300 [8324 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T19:31:25,247-0300 [8324 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T19:31:26,764-0300 [8324 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T19:31:26,764-0300 [8324 57] com.newrelic INFO: Agent run id: BQ9eAyvelfUiAHdzAUDZmFRptzOcAAIBAAAnIQEAACCEAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T19:31:26,764-0300 [8324 57] com.newrelic INFO: Agent 8324@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T19:31:26,765-0300 [8324 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T19:31:26,766-0300 [8324 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T19:31:26,766-0300 [8324 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T19:31:26,766-0300 [8324 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T19:31:26,768-0300 [8324 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T19:31:26,769-0300 [8324 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T19:31:26,769-0300 [8324 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T19:31:27,500-0300 [8324 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T19:31:27,500-0300 [8324 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T19:31:27,501-0300 [8324 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T19:41:36,148-0300 [8324 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T19:41:40,331-0300 [20616 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T19:41:40,331-0300 [20616 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T19:41:40,331-0300 [20616 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T19:41:40,331-0300 [20616 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T19:41:40,331-0300 [20616 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T19:41:40,331-0300 [20616 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T19:41:40,783-0300 [20616 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T19:41:41,482-0300 [20616 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T19:41:41,484-0300 [20616 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T19:41:41,484-0300 [20616 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T19:41:41,484-0300 [20616 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T19:41:41,487-0300 [20616 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T19:41:41,697-0300 [20616 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T19:41:41,846-0300 [20616 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T19:41:41,851-0300 [20616 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T19:41:41,851-0300 [20616 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T19:41:41,852-0300 [20616 1] com.newrelic INFO: Premain startup complete in 2.234ms
+2026-03-15T19:41:41,854-0300 [20616 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T19:41:44,901-0300 [20616 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T19:41:51,874-0300 [20616 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T19:41:51,875-0300 [20616 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T19:41:52,756-0300 [20616 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T19:41:53,407-0300 [20616 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T19:41:53,407-0300 [20616 57] com.newrelic INFO: Agent run id: BZbhWBr9Lk6cAHdzAUDZmFRptzX0AAIBAAAnIQEAAFCIAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T19:41:53,407-0300 [20616 57] com.newrelic INFO: Agent 20616@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T19:41:53,407-0300 [20616 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T19:41:53,409-0300 [20616 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T19:41:53,409-0300 [20616 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T19:41:53,409-0300 [20616 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T19:41:53,412-0300 [20616 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T19:41:53,412-0300 [20616 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T19:41:53,412-0300 [20616 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T19:41:53,939-0300 [20616 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T19:41:53,940-0300 [20616 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T19:41:53,940-0300 [20616 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T19:53:27,596-0300 [20616 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T20:58:20,219-0300 [21968 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T20:58:20,220-0300 [21968 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T20:58:20,220-0300 [21968 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T20:58:20,220-0300 [21968 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T20:58:20,220-0300 [21968 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T20:58:20,220-0300 [21968 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T20:58:20,705-0300 [21968 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T20:58:21,337-0300 [21968 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T20:58:21,340-0300 [21968 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T20:58:21,341-0300 [21968 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T20:58:21,341-0300 [21968 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T20:58:21,345-0300 [21968 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T20:58:21,561-0300 [21968 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T20:58:21,719-0300 [21968 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T20:58:21,728-0300 [21968 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T20:58:21,728-0300 [21968 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T20:58:21,728-0300 [21968 1] com.newrelic INFO: Premain startup complete in 2.241ms
+2026-03-15T20:58:21,731-0300 [21968 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T20:58:24,394-0300 [21968 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T20:58:31,732-0300 [21968 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T20:58:31,733-0300 [21968 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T20:58:32,899-0300 [21968 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T20:58:34,111-0300 [21968 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T20:58:34,111-0300 [21968 57] com.newrelic INFO: Agent run id: Bc6xpEur0-eiAHdzAUDZmFRpt0gAAAIBAAAnIQEAAFXQAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T20:58:34,111-0300 [21968 57] com.newrelic INFO: Agent 21968@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T20:58:34,111-0300 [21968 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T20:58:34,112-0300 [21968 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T20:58:34,112-0300 [21968 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T20:58:34,112-0300 [21968 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T20:58:34,114-0300 [21968 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T20:58:34,114-0300 [21968 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T20:58:34,115-0300 [21968 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T20:58:34,489-0300 [21968 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T20:58:34,489-0300 [21968 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T20:58:34,489-0300 [21968 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T21:17:25,527-0300 [21968 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T21:17:27,928-0300 [20688 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T21:17:27,929-0300 [20688 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T21:17:27,929-0300 [20688 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T21:17:27,929-0300 [20688 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T21:17:27,929-0300 [20688 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T21:17:27,929-0300 [20688 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T21:17:28,386-0300 [20688 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T21:17:28,972-0300 [20688 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T21:17:28,975-0300 [20688 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T21:17:28,975-0300 [20688 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T21:17:28,975-0300 [20688 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T21:17:28,978-0300 [20688 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T21:17:29,200-0300 [20688 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T21:17:29,352-0300 [20688 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T21:17:29,361-0300 [20688 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T21:17:29,361-0300 [20688 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T21:17:29,362-0300 [20688 1] com.newrelic INFO: Premain startup complete in 2.158ms
+2026-03-15T21:17:29,364-0300 [20688 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T21:17:32,080-0300 [20688 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T21:17:39,369-0300 [20688 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T21:17:39,371-0300 [20688 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T21:17:40,358-0300 [20688 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T21:17:40,882-0300 [20688 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T21:17:40,882-0300 [20688 57] com.newrelic INFO: Agent run id: Be1aAB3bMOpQAHdzAUDZmFRpt0x0AAIBAAAnIQEAAFDQAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T21:17:40,882-0300 [20688 57] com.newrelic INFO: Agent 20688@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T21:17:40,882-0300 [20688 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T21:17:40,883-0300 [20688 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T21:17:40,883-0300 [20688 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T21:17:40,883-0300 [20688 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T21:17:40,887-0300 [20688 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T21:17:40,887-0300 [20688 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T21:17:40,887-0300 [20688 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T21:17:41,216-0300 [20688 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T21:17:41,216-0300 [20688 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T21:17:41,217-0300 [20688 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T21:31:25,505-0300 [20688 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T23:12:51,024-0300 [22468 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T23:12:51,025-0300 [22468 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T23:12:51,025-0300 [22468 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T23:12:51,025-0300 [22468 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T23:12:51,025-0300 [22468 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T23:12:51,025-0300 [22468 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T23:12:51,572-0300 [22468 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T23:12:52,194-0300 [22468 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T23:12:52,195-0300 [22468 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T23:12:52,195-0300 [22468 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:12:52,195-0300 [22468 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:12:52,201-0300 [22468 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T23:12:52,446-0300 [22468 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T23:12:52,597-0300 [22468 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T23:12:52,598-0300 [22468 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T23:12:52,598-0300 [22468 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T23:12:52,598-0300 [22468 1] com.newrelic INFO: Premain startup complete in 2.333ms
+2026-03-15T23:12:52,598-0300 [22468 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T23:12:55,120-0300 [22468 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T23:13:02,618-0300 [22468 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T23:13:02,620-0300 [22468 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:13:03,482-0300 [22468 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T23:13:04,179-0300 [22468 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T23:13:04,179-0300 [22468 57] com.newrelic INFO: Agent run id: BZVGFne6XQBZAHdzAUDZmFRpt2ekAAIBAAAnIQEAAFfEAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T23:13:04,179-0300 [22468 57] com.newrelic INFO: Agent 22468@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T23:13:04,179-0300 [22468 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T23:13:04,179-0300 [22468 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:13:04,179-0300 [22468 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:13:04,179-0300 [22468 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:13:04,195-0300 [22468 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:13:04,195-0300 [22468 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:13:04,195-0300 [22468 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:13:04,950-0300 [22468 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T23:13:04,950-0300 [22468 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T23:13:04,951-0300 [22468 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:15:31,930-0300 [22468 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T23:15:35,620-0300 [9648 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T23:15:35,621-0300 [9648 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T23:15:35,621-0300 [9648 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T23:15:35,621-0300 [9648 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T23:15:35,621-0300 [9648 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T23:15:35,621-0300 [9648 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T23:15:36,091-0300 [9648 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T23:15:36,698-0300 [9648 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T23:15:36,700-0300 [9648 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T23:15:36,700-0300 [9648 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:15:36,700-0300 [9648 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:15:36,704-0300 [9648 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T23:15:36,906-0300 [9648 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T23:15:37,038-0300 [9648 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T23:15:37,045-0300 [9648 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T23:15:37,045-0300 [9648 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T23:15:37,045-0300 [9648 1] com.newrelic INFO: Premain startup complete in 2.136ms
+2026-03-15T23:15:37,047-0300 [9648 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T23:15:39,760-0300 [9648 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T23:15:47,059-0300 [9648 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T23:15:47,060-0300 [9648 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:15:48,037-0300 [9648 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T23:15:49,089-0300 [9648 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T23:15:49,089-0300 [9648 57] com.newrelic INFO: Agent run id: BTSGcSm5GEAqAHdzAUDZmFRpt2gcAAIBAAAnIQEAACWwAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T23:15:49,090-0300 [9648 57] com.newrelic INFO: Agent 9648@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T23:15:49,090-0300 [9648 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T23:15:49,092-0300 [9648 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:15:49,092-0300 [9648 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:15:49,092-0300 [9648 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:15:49,094-0300 [9648 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:15:49,094-0300 [9648 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:15:49,094-0300 [9648 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:15:49,722-0300 [9648 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T23:15:49,722-0300 [9648 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T23:15:49,722-0300 [9648 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:17:11,483-0300 [9648 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T23:17:14,841-0300 [20052 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T23:17:14,841-0300 [20052 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T23:17:14,841-0300 [20052 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T23:17:14,841-0300 [20052 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T23:17:14,841-0300 [20052 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T23:17:14,841-0300 [20052 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T23:17:15,272-0300 [20052 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T23:17:15,921-0300 [20052 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T23:17:15,923-0300 [20052 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T23:17:15,924-0300 [20052 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:17:15,924-0300 [20052 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:17:15,927-0300 [20052 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T23:17:16,146-0300 [20052 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T23:17:16,295-0300 [20052 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T23:17:16,299-0300 [20052 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T23:17:16,299-0300 [20052 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T23:17:16,299-0300 [20052 1] com.newrelic INFO: Premain startup complete in 2.139ms
+2026-03-15T23:17:16,302-0300 [20052 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T23:17:18,846-0300 [20052 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T23:17:26,319-0300 [20052 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T23:17:26,320-0300 [20052 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:17:27,502-0300 [20052 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T23:17:28,259-0300 [20052 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T23:17:28,260-0300 [20052 57] com.newrelic INFO: Agent run id: BYbZcizZdJCWAHdzAUDZmFRpt2iUAAIBAAAnIQEAAE5UAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T23:17:28,260-0300 [20052 57] com.newrelic INFO: Agent 20052@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T23:17:28,260-0300 [20052 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T23:17:28,261-0300 [20052 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:17:28,261-0300 [20052 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:17:28,261-0300 [20052 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:17:28,263-0300 [20052 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:17:28,263-0300 [20052 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:17:28,263-0300 [20052 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:17:28,970-0300 [20052 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T23:17:28,971-0300 [20052 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T23:17:28,971-0300 [20052 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:18:55,790-0300 [20052 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T23:18:59,121-0300 [14544 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T23:18:59,121-0300 [14544 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T23:18:59,121-0300 [14544 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T23:18:59,121-0300 [14544 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T23:18:59,121-0300 [14544 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T23:18:59,121-0300 [14544 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T23:18:59,559-0300 [14544 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T23:19:00,145-0300 [14544 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T23:19:00,149-0300 [14544 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T23:19:00,149-0300 [14544 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:19:00,149-0300 [14544 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:19:00,154-0300 [14544 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T23:19:00,384-0300 [14544 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T23:19:00,538-0300 [14544 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T23:19:00,544-0300 [14544 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T23:19:00,544-0300 [14544 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T23:19:00,544-0300 [14544 1] com.newrelic INFO: Premain startup complete in 2.081ms
+2026-03-15T23:19:00,547-0300 [14544 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T23:19:03,026-0300 [14544 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T23:19:10,563-0300 [14544 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T23:19:10,565-0300 [14544 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:19:11,885-0300 [14544 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T23:19:13,212-0300 [14544 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T23:19:13,212-0300 [14544 57] com.newrelic INFO: Agent run id: BToVTfmJxHuqAHdzAUDZmFRpt2kMAAIBAAAnIQEAADjQAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T23:19:13,212-0300 [14544 57] com.newrelic INFO: Agent 14544@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T23:19:13,212-0300 [14544 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T23:19:13,214-0300 [14544 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:19:13,214-0300 [14544 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:19:13,214-0300 [14544 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:19:13,216-0300 [14544 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:19:13,216-0300 [14544 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:19:13,216-0300 [14544 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:19:13,626-0300 [14544 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T23:19:13,627-0300 [14544 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T23:19:13,627-0300 [14544 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:23:13,921-0300 [14544 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T23:23:17,511-0300 [19324 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T23:23:17,511-0300 [19324 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T23:23:17,511-0300 [19324 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T23:23:17,511-0300 [19324 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T23:23:17,512-0300 [19324 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T23:23:17,512-0300 [19324 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T23:23:17,960-0300 [19324 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T23:23:18,564-0300 [19324 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T23:23:18,564-0300 [19324 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T23:23:18,564-0300 [19324 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:23:18,564-0300 [19324 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:23:18,570-0300 [19324 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T23:23:18,756-0300 [19324 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T23:23:18,905-0300 [19324 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T23:23:18,909-0300 [19324 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T23:23:18,909-0300 [19324 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T23:23:18,909-0300 [19324 1] com.newrelic INFO: Premain startup complete in 2.074ms
+2026-03-15T23:23:18,911-0300 [19324 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T23:23:21,323-0300 [19324 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T23:23:28,919-0300 [19324 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T23:23:28,920-0300 [19324 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:23:30,211-0300 [19324 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T23:23:31,402-0300 [19324 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T23:23:31,402-0300 [19324 57] com.newrelic INFO: Agent run id: BTMhUIe9Sx-bAHdzAUDZmFRpt2n8AAIBAAAnIQEAAEt8AgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T23:23:31,402-0300 [19324 57] com.newrelic INFO: Agent 19324@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T23:23:31,402-0300 [19324 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T23:23:31,403-0300 [19324 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:23:31,403-0300 [19324 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:23:31,403-0300 [19324 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:23:31,405-0300 [19324 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:23:31,405-0300 [19324 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:23:31,405-0300 [19324 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:23:32,195-0300 [19324 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T23:23:32,196-0300 [19324 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T23:23:32,196-0300 [19324 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:24:20,899-0300 [19324 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T23:24:24,306-0300 [13940 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T23:24:24,306-0300 [13940 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T23:24:24,306-0300 [13940 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T23:24:24,306-0300 [13940 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T23:24:24,306-0300 [13940 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T23:24:24,306-0300 [13940 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T23:24:24,752-0300 [13940 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T23:24:25,411-0300 [13940 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T23:24:25,426-0300 [13940 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T23:24:25,426-0300 [13940 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:24:25,426-0300 [13940 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:24:25,429-0300 [13940 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T23:24:25,636-0300 [13940 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T23:24:25,760-0300 [13940 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T23:24:25,760-0300 [13940 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T23:24:25,760-0300 [13940 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T23:24:25,760-0300 [13940 1] com.newrelic INFO: Premain startup complete in 2.123ms
+2026-03-15T23:24:25,776-0300 [13940 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T23:24:28,222-0300 [13940 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T23:24:35,787-0300 [13940 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T23:24:35,787-0300 [13940 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:24:36,947-0300 [13940 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T23:24:38,096-0300 [13940 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T23:24:38,096-0300 [13940 57] com.newrelic INFO: Agent run id: BeV7GPOCSA9lAHdzAUDZmFRpt2o4AAIBAAAnIQEAADZ0AgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T23:24:38,096-0300 [13940 57] com.newrelic INFO: Agent 13940@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T23:24:38,096-0300 [13940 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T23:24:38,096-0300 [13940 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:24:38,096-0300 [13940 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:24:38,096-0300 [13940 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:24:38,096-0300 [13940 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:24:38,096-0300 [13940 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:24:38,112-0300 [13940 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:24:39,028-0300 [13940 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T23:24:39,028-0300 [13940 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T23:24:39,028-0300 [13940 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:32:49,150-0300 [13940 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T23:32:53,097-0300 [3336 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T23:32:53,098-0300 [3336 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T23:32:53,098-0300 [3336 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T23:32:53,098-0300 [3336 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T23:32:53,098-0300 [3336 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T23:32:53,098-0300 [3336 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T23:32:53,542-0300 [3336 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T23:32:54,214-0300 [3336 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T23:32:54,216-0300 [3336 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T23:32:54,217-0300 [3336 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:32:54,217-0300 [3336 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:32:54,219-0300 [3336 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T23:32:54,424-0300 [3336 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T23:32:54,582-0300 [3336 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T23:32:54,587-0300 [3336 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T23:32:54,587-0300 [3336 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T23:32:54,587-0300 [3336 1] com.newrelic INFO: Premain startup complete in 2.159ms
+2026-03-15T23:32:54,590-0300 [3336 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T23:32:57,415-0300 [3336 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-15T23:33:04,600-0300 [3336 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-15T23:33:04,600-0300 [3336 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:33:05,432-0300 [3336 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-15T23:33:06,094-0300 [3336 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-15T23:33:06,095-0300 [3336 57] com.newrelic INFO: Agent run id: BfvopanclWSEAHdzAUDZmFRpt2xUAAIBAAAnIQEAAA0IAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-15T23:33:06,095-0300 [3336 57] com.newrelic INFO: Agent 3336@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-15T23:33:06,095-0300 [3336 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-15T23:33:06,096-0300 [3336 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:33:06,096-0300 [3336 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:33:06,096-0300 [3336 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:33:06,098-0300 [3336 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-15T23:33:06,098-0300 [3336 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-15T23:33:06,098-0300 [3336 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-15T23:33:06,608-0300 [3336 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-15T23:33:06,608-0300 [3336 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-15T23:33:06,608-0300 [3336 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-15T23:59:51,033-0300 [3336 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-15T23:59:54,286-0300 [21472 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-15T23:59:54,286-0300 [21472 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-15T23:59:54,286-0300 [21472 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-15T23:59:54,286-0300 [21472 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-15T23:59:54,286-0300 [21472 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-15T23:59:54,286-0300 [21472 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-15T23:59:54,743-0300 [21472 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-15T23:59:55,444-0300 [21472 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-15T23:59:55,460-0300 [21472 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-15T23:59:55,460-0300 [21472 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:59:55,460-0300 [21472 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-15T23:59:55,460-0300 [21472 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-15T23:59:55,683-0300 [21472 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-15T23:59:55,825-0300 [21472 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-15T23:59:55,831-0300 [21472 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-15T23:59:55,831-0300 [21472 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-15T23:59:55,831-0300 [21472 1] com.newrelic INFO: Premain startup complete in 2.259ms
+2026-03-15T23:59:55,831-0300 [21472 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-15T23:59:58,202-0300 [21472 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-16T00:00:05,852-0300 [21472 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-16T00:00:05,853-0300 [21472 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T00:00:07,085-0300 [21472 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-16T00:00:08,260-0300 [21472 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-16T00:00:08,260-0300 [21472 57] com.newrelic INFO: Agent run id: BRgO1Dju-my3AHdzAUDZmFRpt3KoAAIBAAAnIQEAAFPgAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-16T00:00:08,260-0300 [21472 57] com.newrelic INFO: Agent 21472@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-16T00:00:08,260-0300 [21472 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-16T00:00:08,262-0300 [21472 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T00:00:08,262-0300 [21472 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T00:00:08,262-0300 [21472 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T00:00:08,265-0300 [21472 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T00:00:08,265-0300 [21472 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T00:00:08,265-0300 [21472 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T00:00:08,624-0300 [21472 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-16T00:00:08,624-0300 [21472 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-16T00:00:08,624-0300 [21472 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T00:03:12,614-0300 [21472 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-16T00:03:15,970-0300 [20764 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-16T00:03:15,970-0300 [20764 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-16T00:03:15,970-0300 [20764 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-16T00:03:15,971-0300 [20764 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-16T00:03:15,971-0300 [20764 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-16T00:03:15,971-0300 [20764 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-16T00:03:16,405-0300 [20764 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-16T00:03:17,027-0300 [20764 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-16T00:03:17,029-0300 [20764 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-16T00:03:17,029-0300 [20764 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T00:03:17,029-0300 [20764 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T00:03:17,034-0300 [20764 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-16T00:03:17,249-0300 [20764 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-16T00:03:17,404-0300 [20764 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-16T00:03:17,411-0300 [20764 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-16T00:03:17,411-0300 [20764 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-16T00:03:17,411-0300 [20764 1] com.newrelic INFO: Premain startup complete in 2.120ms
+2026-03-16T00:03:17,415-0300 [20764 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-16T00:03:19,925-0300 [20764 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-16T00:03:27,428-0300 [20764 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-16T00:03:27,429-0300 [20764 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T00:03:28,354-0300 [20764 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-16T00:03:29,394-0300 [20764 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-16T00:03:29,394-0300 [20764 57] com.newrelic INFO: Agent run id: BfzB35yoyWPFAHdzAUDZmFRpt3NcAAIBAAAnIQEAAFEcAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-16T00:03:29,394-0300 [20764 57] com.newrelic INFO: Agent 20764@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-16T00:03:29,394-0300 [20764 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-16T00:03:29,395-0300 [20764 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T00:03:29,396-0300 [20764 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T00:03:29,396-0300 [20764 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T00:03:29,398-0300 [20764 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T00:03:29,398-0300 [20764 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T00:03:29,398-0300 [20764 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T00:03:30,241-0300 [20764 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-16T00:03:30,242-0300 [20764 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-16T00:03:30,242-0300 [20764 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T00:03:34,635-0300 [20764 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-16T00:03:38,110-0300 [19740 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-16T00:03:38,110-0300 [19740 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-16T00:03:38,111-0300 [19740 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-16T00:03:38,111-0300 [19740 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-16T00:03:38,111-0300 [19740 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-16T00:03:38,111-0300 [19740 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-16T00:03:38,561-0300 [19740 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-16T00:03:39,172-0300 [19740 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-16T00:03:39,175-0300 [19740 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-16T00:03:39,175-0300 [19740 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T00:03:39,175-0300 [19740 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T00:03:39,181-0300 [19740 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-16T00:03:39,405-0300 [19740 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-16T00:03:39,558-0300 [19740 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-16T00:03:39,566-0300 [19740 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-16T00:03:39,567-0300 [19740 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-16T00:03:39,567-0300 [19740 1] com.newrelic INFO: Premain startup complete in 2.161ms
+2026-03-16T00:03:39,568-0300 [19740 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-16T00:03:42,098-0300 [19740 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-16T00:03:49,596-0300 [19740 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-16T00:03:49,598-0300 [19740 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T00:03:50,905-0300 [19740 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-16T00:03:52,608-0300 [19740 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-16T00:03:52,609-0300 [19740 57] com.newrelic INFO: Agent run id: BcAkxC782FFeAHdzAUDZmFRpt3NcAAIBAAAnIQEAAE0cAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-16T00:03:52,609-0300 [19740 57] com.newrelic INFO: Agent 19740@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-16T00:03:52,610-0300 [19740 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-16T00:03:52,612-0300 [19740 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T00:03:52,612-0300 [19740 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T00:03:52,612-0300 [19740 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T00:03:52,617-0300 [19740 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T00:03:52,617-0300 [19740 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T00:03:52,617-0300 [19740 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T00:03:53,071-0300 [19740 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-16T00:03:53,071-0300 [19740 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-16T00:03:53,072-0300 [19740 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T00:13:32,169-0300 [19740 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-16T00:14:28,309-0300 [16688 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-16T00:14:28,309-0300 [16688 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-16T00:14:28,309-0300 [16688 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-16T00:14:28,309-0300 [16688 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-16T00:14:28,309-0300 [16688 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-16T00:14:28,309-0300 [16688 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-16T00:14:28,760-0300 [16688 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-16T00:14:29,500-0300 [16688 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-16T00:14:29,503-0300 [16688 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-16T00:14:29,503-0300 [16688 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T00:14:29,503-0300 [16688 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T00:14:29,509-0300 [16688 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-16T00:14:29,707-0300 [16688 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-16T00:14:29,857-0300 [16688 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-16T00:14:29,861-0300 [16688 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-16T00:14:29,861-0300 [16688 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-16T00:14:29,861-0300 [16688 1] com.newrelic INFO: Premain startup complete in 2.251ms
+2026-03-16T00:14:29,863-0300 [16688 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-16T00:14:32,734-0300 [16688 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-16T00:14:39,870-0300 [16688 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-16T00:14:39,871-0300 [16688 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T00:14:40,839-0300 [16688 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-16T00:14:41,888-0300 [16688 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-16T00:14:41,888-0300 [16688 57] com.newrelic INFO: Agent run id: BUH1l-y_9XiXAHdzAUDZmFRpt3XwAAIBAAAnIQEAAEEwAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-16T00:14:41,889-0300 [16688 57] com.newrelic INFO: Agent 16688@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-16T00:14:41,889-0300 [16688 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-16T00:14:41,890-0300 [16688 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T00:14:41,890-0300 [16688 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T00:14:41,890-0300 [16688 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T00:14:41,893-0300 [16688 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T00:14:41,893-0300 [16688 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T00:14:41,893-0300 [16688 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T00:14:42,497-0300 [16688 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-16T00:14:42,497-0300 [16688 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-16T00:14:42,497-0300 [16688 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T01:16:46,226-0300 [16688 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-16T17:01:54,780-0300 [19748 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-16T17:01:54,780-0300 [19748 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-16T17:01:54,780-0300 [19748 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-16T17:01:54,780-0300 [19748 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-16T17:01:54,781-0300 [19748 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-16T17:01:54,781-0300 [19748 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-16T17:01:55,663-0300 [19748 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-16T17:01:56,859-0300 [19748 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-16T17:01:56,862-0300 [19748 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-16T17:01:56,863-0300 [19748 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T17:01:56,863-0300 [19748 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T17:01:56,868-0300 [19748 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-16T17:01:57,370-0300 [19748 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-16T17:01:57,740-0300 [19748 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-16T17:01:57,752-0300 [19748 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-16T17:01:57,752-0300 [19748 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@ba4d54
+2026-03-16T17:01:57,753-0300 [19748 1] com.newrelic INFO: Premain startup complete in 4.333ms
+2026-03-16T17:01:57,757-0300 [19748 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-16T17:02:01,902-0300 [19748 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-16T17:02:07,774-0300 [19748 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-16T17:02:07,776-0300 [19748 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T17:02:09,013-0300 [19748 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-16T17:02:10,185-0300 [19748 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-16T17:02:10,185-0300 [19748 57] com.newrelic INFO: Agent run id: BVHqLwqfhg62AHdzAUDZmFRpuGIwAAIBAAAnIQEAAE0kAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-16T17:02:10,185-0300 [19748 57] com.newrelic INFO: Agent 19748@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-16T17:02:10,185-0300 [19748 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-16T17:02:10,187-0300 [19748 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T17:02:10,187-0300 [19748 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T17:02:10,187-0300 [19748 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T17:02:10,190-0300 [19748 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T17:02:10,190-0300 [19748 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T17:02:10,190-0300 [19748 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T17:02:10,896-0300 [19748 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-16T17:02:10,896-0300 [19748 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-16T17:02:10,897-0300 [19748 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T17:18:53,824-0300 [19748 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-16T17:35:44,270-0300 [20204 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-16T17:35:44,270-0300 [20204 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-16T17:35:44,271-0300 [20204 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-16T17:35:44,271-0300 [20204 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-16T17:35:44,271-0300 [20204 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-16T17:35:44,271-0300 [20204 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-16T17:35:44,974-0300 [20204 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-16T17:35:46,142-0300 [20204 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-16T17:35:46,144-0300 [20204 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-16T17:35:46,144-0300 [20204 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T17:35:46,144-0300 [20204 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T17:35:46,150-0300 [20204 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-16T17:35:46,511-0300 [20204 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-16T17:35:46,768-0300 [20204 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-16T17:35:46,776-0300 [20204 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-16T17:35:46,776-0300 [20204 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@2471cca7
+2026-03-16T17:35:46,776-0300 [20204 1] com.newrelic INFO: Premain startup complete in 3.643ms
+2026-03-16T17:35:46,778-0300 [20204 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-16T17:35:51,336-0300 [20204 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-16T17:35:56,798-0300 [20204 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-16T17:35:56,799-0300 [20204 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T17:35:57,884-0300 [20204 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-16T17:35:58,960-0300 [20204 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-16T17:35:58,960-0300 [20204 57] com.newrelic INFO: Agent run id: BZBvLaC205_5AHdzAUDZmFRpuGnsAAIBAAAnIQEAAE7sAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-16T17:35:58,961-0300 [20204 57] com.newrelic INFO: Agent 20204@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-16T17:35:58,961-0300 [20204 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-16T17:35:58,962-0300 [20204 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T17:35:58,963-0300 [20204 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T17:35:58,963-0300 [20204 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T17:35:58,966-0300 [20204 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T17:35:58,966-0300 [20204 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T17:35:58,966-0300 [20204 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T17:35:59,288-0300 [20204 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-16T17:35:59,289-0300 [20204 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-16T17:35:59,290-0300 [20204 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T17:39:37,300-0300 [20204 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-16T17:39:41,825-0300 [17088 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-16T17:39:41,826-0300 [17088 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-16T17:39:41,826-0300 [17088 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-16T17:39:41,826-0300 [17088 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-16T17:39:41,826-0300 [17088 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-16T17:39:41,826-0300 [17088 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-16T17:39:42,431-0300 [17088 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-16T17:39:43,472-0300 [17088 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-16T17:39:43,476-0300 [17088 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-16T17:39:43,476-0300 [17088 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T17:39:43,476-0300 [17088 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T17:39:43,480-0300 [17088 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-16T17:39:43,822-0300 [17088 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-16T17:39:44,115-0300 [17088 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-16T17:39:44,131-0300 [17088 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-16T17:39:44,131-0300 [17088 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@2471cca7
+2026-03-16T17:39:44,131-0300 [17088 1] com.newrelic INFO: Premain startup complete in 3.272ms
+2026-03-16T17:39:44,134-0300 [17088 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-16T17:39:47,831-0300 [17088 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-16T17:39:54,139-0300 [17088 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-16T17:39:54,141-0300 [17088 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T17:39:55,458-0300 [17088 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-16T17:39:57,081-0300 [17088 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-16T17:39:57,082-0300 [17088 57] com.newrelic INFO: Agent run id: BQYC5QTr54_FAHdzAUDZmFRpuGrcAAIBAAAnIQEAAELAAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-16T17:39:57,082-0300 [17088 57] com.newrelic INFO: Agent 17088@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-16T17:39:57,082-0300 [17088 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-16T17:39:57,084-0300 [17088 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T17:39:57,084-0300 [17088 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T17:39:57,084-0300 [17088 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T17:39:57,087-0300 [17088 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T17:39:57,087-0300 [17088 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T17:39:57,087-0300 [17088 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T17:39:57,871-0300 [17088 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-16T17:39:57,871-0300 [17088 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-16T17:39:57,872-0300 [17088 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T17:42:03,787-0300 [17088 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-16T17:42:08,007-0300 [20884 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-16T17:42:08,008-0300 [20884 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-16T17:42:08,008-0300 [20884 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-16T17:42:08,008-0300 [20884 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-16T17:42:08,008-0300 [20884 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-16T17:42:08,008-0300 [20884 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-16T17:42:08,653-0300 [20884 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-16T17:42:09,663-0300 [20884 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-16T17:42:09,666-0300 [20884 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-16T17:42:09,667-0300 [20884 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T17:42:09,667-0300 [20884 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T17:42:09,681-0300 [20884 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-16T17:42:10,054-0300 [20884 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-16T17:42:10,310-0300 [20884 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-16T17:42:10,321-0300 [20884 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-16T17:42:10,321-0300 [20884 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@2471cca7
+2026-03-16T17:42:10,322-0300 [20884 1] com.newrelic INFO: Premain startup complete in 3.325ms
+2026-03-16T17:42:10,324-0300 [20884 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-16T17:42:14,031-0300 [20884 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-16T17:42:20,351-0300 [20884 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-16T17:42:20,352-0300 [20884 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T17:42:21,165-0300 [20884 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-16T17:42:21,574-0300 [20884 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-16T17:42:21,574-0300 [20884 57] com.newrelic INFO: Agent run id: BZsZs-Gc3f15AHdzAUDZmFRpuGuQAAIBAAAnIQEAAFGUAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-16T17:42:21,575-0300 [20884 57] com.newrelic INFO: Agent 20884@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-16T17:42:21,575-0300 [20884 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-16T17:42:21,577-0300 [20884 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T17:42:21,577-0300 [20884 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T17:42:21,577-0300 [20884 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T17:42:21,582-0300 [20884 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T17:42:21,582-0300 [20884 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T17:42:21,582-0300 [20884 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T17:42:23,859-0300 [20884 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-16T17:42:23,859-0300 [20884 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-16T17:42:23,860-0300 [20884 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T17:46:50,229-0300 [20884 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-16T18:13:48,924-0300 [10848 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-16T18:13:48,924-0300 [10848 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-16T18:13:48,924-0300 [10848 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-16T18:13:48,924-0300 [10848 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-16T18:13:48,925-0300 [10848 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-16T18:13:48,925-0300 [10848 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-16T18:13:49,608-0300 [10848 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-16T18:13:50,562-0300 [10848 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-16T18:13:50,567-0300 [10848 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-16T18:13:50,567-0300 [10848 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T18:13:50,567-0300 [10848 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T18:13:50,574-0300 [10848 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-16T18:13:51,008-0300 [10848 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-16T18:13:51,244-0300 [10848 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-16T18:13:51,255-0300 [10848 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-16T18:13:51,256-0300 [10848 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@2471cca7
+2026-03-16T18:13:51,256-0300 [10848 1] com.newrelic INFO: Premain startup complete in 3.422ms
+2026-03-16T18:13:51,260-0300 [10848 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-16T18:13:55,553-0300 [10848 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-16T18:14:01,255-0300 [10848 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-16T18:14:01,257-0300 [10848 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T18:14:02,317-0300 [10848 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-16T18:14:03,386-0300 [10848 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-16T18:14:03,386-0300 [10848 57] com.newrelic INFO: Agent run id: BXVXG9HMM8paAHdzAUDZmFRpuHMQAAIBAAAnIQEAACpgAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-16T18:14:03,386-0300 [10848 57] com.newrelic INFO: Agent 10848@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-16T18:14:03,387-0300 [10848 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-16T18:14:03,388-0300 [10848 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T18:14:03,389-0300 [10848 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T18:14:03,389-0300 [10848 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T18:14:03,392-0300 [10848 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T18:14:03,392-0300 [10848 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T18:14:03,392-0300 [10848 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T18:14:03,706-0300 [10848 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-16T18:14:03,706-0300 [10848 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-16T18:14:03,707-0300 [10848 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T18:15:21,820-0300 [10848 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-16T18:15:24,706-0300 [1760 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-16T18:15:24,706-0300 [1760 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-16T18:15:24,706-0300 [1760 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-16T18:15:24,706-0300 [1760 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-16T18:15:24,706-0300 [1760 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-16T18:15:24,706-0300 [1760 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-16T18:15:25,716-0300 [1760 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-16T18:15:26,763-0300 [1760 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-16T18:15:26,765-0300 [1760 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-16T18:15:26,765-0300 [1760 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T18:15:26,765-0300 [1760 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T18:15:26,773-0300 [1760 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-16T18:15:27,098-0300 [1760 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-16T18:15:27,316-0300 [1760 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-16T18:15:27,325-0300 [1760 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-16T18:15:27,325-0300 [1760 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@2471cca7
+2026-03-16T18:15:27,326-0300 [1760 1] com.newrelic INFO: Premain startup complete in 3.574ms
+2026-03-16T18:15:27,328-0300 [1760 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-16T18:15:31,112-0300 [1760 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-16T18:15:37,343-0300 [1760 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-16T18:15:37,344-0300 [1760 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T18:15:38,577-0300 [1760 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-16T18:15:39,486-0300 [1760 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-16T18:15:39,486-0300 [1760 57] com.newrelic INFO: Agent run id: Bb0KEnyCtiwFAHdzAUDZmFRpuHNMAAIBAAAnIQEAAAbgAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-16T18:15:39,487-0300 [1760 57] com.newrelic INFO: Agent 1760@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-16T18:15:39,487-0300 [1760 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-16T18:15:39,488-0300 [1760 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T18:15:39,488-0300 [1760 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T18:15:39,488-0300 [1760 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T18:15:39,491-0300 [1760 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T18:15:39,491-0300 [1760 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T18:15:39,491-0300 [1760 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T18:15:40,221-0300 [1760 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-16T18:15:40,222-0300 [1760 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-16T18:15:40,222-0300 [1760 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T18:24:32,849-0300 [1760 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-03-16T18:24:37,991-0300 [18268 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\logs\newrelic_agent.log
+2026-03-16T18:24:37,991-0300 [18268 1] com.newrelic INFO: JRE vendor Oracle Corporation version 21.0.8
+2026-03-16T18:24:37,991-0300 [18268 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 21.0.8+12-LTS-250
+2026-03-16T18:24:37,991-0300 [18268 1] com.newrelic INFO: OS Windows 11 version 10.0 arch amd64
+2026-03-16T18:24:37,991-0300 [18268 1] com.newrelic INFO: Agent Host: Carlos IP: 192.168.1.82
+2026-03-16T18:24:37,991-0300 [18268 1] com.newrelic INFO: New Relic Agent v9.1.0 is initializing...
+2026-03-16T18:24:38,694-0300 [18268 39] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-03-16T18:24:39,870-0300 [18268 1] com.newrelic INFO: The full granularity root sampler was configured to use the adaptive sampler type.
+2026-03-16T18:24:39,872-0300 [18268 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-03-16T18:24:39,872-0300 [18268 1] com.newrelic INFO: The full granularity remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T18:24:39,873-0300 [18268 1] com.newrelic INFO: The full granularity remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-03-16T18:24:39,876-0300 [18268 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-03-16T18:24:40,201-0300 [18268 1] com.newrelic INFO: Setting audit_mode to false
+2026-03-16T18:24:40,451-0300 [18268 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\carlo\Desktop\sistema-bodega\newrelic-java\newrelic\.\newrelic.yml
+2026-03-16T18:24:40,459-0300 [18268 1] com.newrelic INFO: New Relic Agent v9.1.0 has started
+2026-03-16T18:24:40,459-0300 [18268 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@2471cca7
+2026-03-16T18:24:40,459-0300 [18268 1] com.newrelic INFO: Premain startup complete in 3.414ms
+2026-03-16T18:24:40,462-0300 [18268 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-03-16T18:24:44,128-0300 [18268 1] com.newrelic INFO: Server Info: Apache Tomcat/11.0.18
+2026-03-16T18:24:50,477-0300 [18268 57] com.newrelic INFO: Host name is Carlos, display host Carlos for application sistema-bodega
+2026-03-16T18:24:50,478-0300 [18268 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T18:24:51,455-0300 [18268 57] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-03-16T18:24:52,362-0300 [18268 57] com.newrelic INFO: Max payload size is 1.000.000 bytes
+2026-03-16T18:24:52,362-0300 [18268 57] com.newrelic INFO: Agent run id: BZJ3XRKAcreeAHdzAUDZmFRpuHVoAAIBAAAnIQEAAEdcAgRA2ZwiAwAFOS4xLjAABkNhcmxvcwAOc2lzdGVtYS1ib2RlZ2E
+2026-03-16T18:24:52,362-0300 [18268 57] com.newrelic INFO: Agent 18268@Carlos/sistema-bodega connected to collector.newrelic.com:443
+2026-03-16T18:24:52,362-0300 [18268 57] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7828225/applications/1088003106
+2026-03-16T18:24:52,364-0300 [18268 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T18:24:52,364-0300 [18268 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T18:24:52,364-0300 [18268 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T18:24:52,366-0300 [18268 57] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-03-16T18:24:52,366-0300 [18268 57] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-03-16T18:24:52,366-0300 [18268 57] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-03-16T18:24:52,675-0300 [18268 57] com.newrelic INFO: Real user monitoring is enabled for application sistema-bodega. Auto instrumentation is enabled.
+2026-03-16T18:24:52,676-0300 [18268 57] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-03-16T18:24:52,676-0300 [18268 57] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-03-16T18:25:57,854-0300 [18268 31] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
